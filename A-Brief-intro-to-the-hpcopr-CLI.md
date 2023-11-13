@@ -1,14 +1,14 @@
-The hpcopr executable is a powerful Command Line Interface (CLI) developed by this project.
+The **hpcopr** executable is a powerful Command Line Interface (CLI) developed by this project.
 
-1. It is designed to be executed by the dedicated system user 'hpc-now'. The user is created during the installation process. 
+1. It is designed to be executed by the dedicated system user '**hpc-now**'. The user is created during the installation process. 
 
-2. When run the hpcopr, you need to either switch to the user hpc-now by the command `su hpc-now`(For GNU/Linux & macOS), or run hpcopr by `sudo -u hpc-now hpcopr ...`(For GNU/Linux & macOS). For Windows clients, the method is a little bit different because Windows OS doesn't support su or sudo command. Your need to:
+2. When run the **hpcopr**, you need to either switch to the user **hpc-now** by the command `su hpc-now`(For GNU/Linux & macOS), or run **hpcopr** by `sudo -u hpc-now hpcopr ...`(For GNU/Linux & macOS). For Windows clients, the method is a little bit different because Windows OS doesn't support the `su` or `sudo` command. Your need to:
 
-- Switch the whole desktop environment to the user 'hpc-now' by Ctrl+Alt+Delete
+- Switch the whole desktop environment to the user '**hpc-now**' by **Ctrl + Alt + Delete**
 
 - Open a command prompt window, and input the command `runas /savecred /user:mymachine\hpc-now cmd` to call another command prompt run by the user 'hpc-now'
 
-3. Like most CLIs, the hpcopr also accepts arguments (separated by space). There are 2 types of arguments:
+3. Like most CLIs, the **hpcopr** also accepts arguments (separated by space). There are 2 types of arguments:
 
 - `CMD_FLAGS:` Command flags, single value. E.g. `--force`
 
