@@ -14,9 +14,10 @@ The hpcopr executable is a powerful Command Line Interface (CLI) developed by th
 
 - CMD_KEY_VALUES: Command key-value pairs. E.g. -c my_first_cluster
 
-An example of a hpcopr command:
 
-sudo -u hpc-now hpcopr init -c my_first_cluster --force
+**An example of a hpcopr command:**
+
+`sudo -u hpc-now hpcopr init -c my_first_cluster --force`
 
 Here, the 'sudo -u hpc-now' prefix tells the shell to run this command as the system user 'hpc-now'
 
