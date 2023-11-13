@@ -10,19 +10,19 @@ The hpcopr executable is a powerful Command Line Interface (CLI) developed by th
 
 3. Like most CLIs, the hpcopr also accepts arguments (separated by space). There are 2 types of arguments:
 
-- CMD_FLAGS: Command flags, single value. E.g. --force
+- `CMD_FLAGS:` Command flags, single value. E.g. `--force`
 
-- CMD_KEY_VALUES: Command key-value pairs. E.g. -c my_first_cluster
+- `CMD_KEY_VALUES:` Command key-value pairs. E.g. `-c my_first_cluster`
 
 
 **An example of a hpcopr command:**
 
 `sudo -u hpc-now hpcopr init -c my_first_cluster --force`
 
-Here, the 'sudo -u hpc-now' prefix tells the shell to run this command as the system user 'hpc-now'
+Here, the '`sudo -u hpc-now`' prefix tells the shell to run this command as the system user 'hpc-now'
 
-'hpcopr init' is the main command
+'`hpcopr init`' is the main command
 
-'-c my_first_cluster' is a key-value pair, which specifies the cluster to be inited by this command
+'`-c my_first_cluster`' is a key-value pair, which specifies the cluster to be inited by this command
 
-'--force' is a command flag. With this command, the hpcopr will re-create the cluster configuration file
+'`--force`' is a command flag. With this command, the hpcopr will re-create the cluster configuration file
